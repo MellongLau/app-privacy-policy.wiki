@@ -1,0 +1,38 @@
+# Wukong · Demon Slayer Privacy Policy
+
+Effective and updated: November 8, 2026
+Developer and privacy contact: mellong@qq.com
+
+This policy describes information handling in the current version. No game account is required. Core gameplay works offline; purchases and restoration require Apple services.
+
+## 1. Local game data
+
+The game stores progress, run records, Essence and cultivation, bestiary discoveries, appearance selections, language, audio and other settings in the app sandbox, with a possible local recovery backup. These records preserve your progress and preferences and are not uploaded by the game to developer servers. The developer operates no game account or cloud-save server. Device or iCloud backups may include app data according to your Apple system settings.
+
+## 2. Purchases and restoration
+
+Paid chapters use the Apple App Store and StoreKit 2. Apple handles account authentication, payments, transaction records and related processing. The game reads Apple-verified product, transaction and entitlement information to show local prices, unlock chapters, restore purchases and apply refunds or revocations. The developer does not obtain payment card details or Apple account passwords through the game and does not upload transaction information to developer servers. Apple's processing is governed by its privacy policy and service notices: https://www.apple.com/legal/privacy/ .
+
+## 3. Permissions, advertising and analytics
+
+The current version does not request camera, microphone, photo library, contacts or location access. It includes no third-party advertising, behavioral analytics or cross-app tracking SDK, does not read advertising identifiers, and does not sell or share player data with advertisers. It does not ask for your name, phone number or government ID.
+
+## 4. Support email
+
+You may voluntarily email mellong@qq.com. Compose Email only opens your mail app and never sends automatically. If you send a message, the developer receives your email address, message and attachments you choose to provide; email providers also process delivery. Do not send passwords, payment card information or unnecessary sensitive data. Support information is used only to respond, troubleshoot and handle privacy requests, not advertising. Information no longer needed after resolution is deleted unless retention is legally required or needed for an unresolved dispute.
+
+## 5. Retention, deletion and choices
+
+Local data remains until removed by the app or system. Deleting the app through system settings removes its local app data; offloading the app may retain documents and data. Manage device or iCloud backups separately in system settings. Local deletion does not request a refund or erase Apple's transaction records. Non-consumable chapters can be restored with the same Apple account. Contact the email above to access, correct or delete information you voluntarily supplied to support. The developer may verify that a request comes from the original sender to protect that information.
+
+## 6. Children and minors
+
+The game has no player accounts, public chat or user-content uploads and does not knowingly solicit children's personal information. Guardians can use Apple's Screen Time, purchase restrictions and Ask to Buy controls. Contact support if a child has supplied unnecessary personal information by email. Refer to your storefront's age rating for age suitability.
+
+## 7. Security and updates
+
+The game uses the app sandbox and Apple's purchase-verification mechanisms. Protect your device and Apple account and do not share passwords. This policy is updated when features or information handling change; the latest version and date appear under Settings → Privacy Policy. Additional notice or consent will be provided where required.
+
+## 8. Contact
+
+For privacy, data or game support questions, email mellong@qq.com.
