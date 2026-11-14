@@ -10,11 +10,11 @@ Apple processes purchases. The app uses purchase receipts and transaction inform
 
 When you submit feedback, your entered name, email address and message, together with the app identifier and version, are sent to our server to address the issue and reply.
 
-When usage analytics is enabled, Google Firebase Analytics processes app instance identifiers, device and app information, screen views and feature interaction events to understand usage and improve the app. Analytics does not include edited photos or their pixel contents.
+The app enables Google Firebase Analytics at startup to process app instance identifiers, device and app information, screen views and feature interaction events to understand usage and improve the app. Analytics does not include edited photos or their pixel contents.
 
 ## Third-Party Services
 
-Apple processes purchases, and Google processes enabled usage analytics. Our server processes feedback and purchase reports. Shared data is limited to these service purposes; service providers receiving the data must provide protection equivalent to that described in this policy.
+Apple processes purchases, and Google processes usage analytics. Our server processes feedback and purchase reports. Shared data is limited to these service purposes; service providers receiving the data must provide protection equivalent to that described in this policy.
 
 Apple privacy policy: https://www.apple.com/legal/privacy/
 
@@ -26,4 +26,4 @@ Photo projects, settings, feedback drafts and cached VIP status are stored on yo
 
 Server feedback and purchase records are retained as needed to address feedback, reconcile purchases and provide support. Data retained by Apple and Google is subject to their respective retention and deletion rules.
 
-You can stop future analytics collection under Settings → Usage analytics. To request deletion of previously collected data, use Settings → Feedback. Photo library and camera permissions can be revoked in iOS Settings.
+For questions about usage analytics or to request deletion of collected data, use Settings → Feedback. Photo library and camera permissions can be revoked in iOS Settings.
