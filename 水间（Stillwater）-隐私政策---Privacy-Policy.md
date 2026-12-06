@@ -81,7 +81,7 @@ App 也會在裝置上儲存外觀、投放畫質等偏好設定。刪除 App �
 
 魚缸資料儲存在您的裝置上。您可以在 App 內管理或移除魚缸內容，也可以刪除 App 以移除本機資料。購買紀錄和交易資格由 Apple 依其政策儲存與管理。如需處理 Apple 帳號或購買紀錄，請使用 Apple 提供的帳號與支援管道。
 
-您可以在 App 的「設定 → 隱私權政策」選擇停止分享使用分析，以撤回同意。撤回後，App 會停止收集新的分析資料，並清除裝置上的分析資料。魚缸功能仍可照常使用。已傳送的資料依 Google Analytics 的保留設定處理。如需查閱或刪除分析資料，請透過本政策末尾的電子郵件聯絡我們。[Google Analytics 資料保留說明](https://support.google.com/analytics/answer/7667196?hl=zh-Hant)
+您可以在 App 的「設定 → 隱私政策」選擇「停止分享使用分析」，以撤回同意。撤回後，App 會停止收集新的分析資料，並清除裝置上的分析資料。魚缸功能仍可照常使用。已傳送的資料依 Google Analytics 的保留設定處理。如需查閱或刪除分析資料，請透過本政策末尾的電子郵件聯絡我們。[Google Analytics 資料保留說明](https://support.google.com/analytics/answer/7667196?hl=zh-Hant)
 
 ### 5. 兒童隱私
 
